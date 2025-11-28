@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>STAR X-PRT COMPUTER TECHNICAL INSTITUTE</title>
+  <meta name="description" content="STAR X-PRT COMPUTER TECHNICAL INSTITUTE — कोर्स, एडमिशन और संपर्क जानकारी।">
+  <style>
+    /* Reset */
+    *{box-sizing:border-box;margin:0;padding:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial}
+    body{line-height:1.5;color:#0f172a;background:linear-gradient(180deg,#f8fafc 0%,#ffffff 100%)}
+
+    /* Container */
+    .container{max-width:1100px;margin:20px auto;padding:20px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{background:#0ea5a4;color:#fff;padding:10px 14px;border-radius:8px;font-weight:700}
+    .brand h1{font-size:18px}
+    nav{display:flex;gap:14px}
+    nav a{color:#0f172a;text-decoration:none;padding:8px;border-radius:8px}
+    nav a.btn{background:#06b6d4;color:#fff}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:16px}
+    .hero .lead{padding:18px}
+    .hero h2{font-size:28px;color:#06202a;margin-bottom:8px}
+    .hero p{color:#334155;margin-bottom:14px}
+    .cta{display:flex;gap:10px}
+    .cta a{padding:12px 16px;border-radius:8px;text-decoration:none;font-weight:600}
+    .primary{background:#06b6d4;color:white}
+    .secondary{background:white;border:1px solid #cbd5e1;color:#0f172a}
+
+    .card{background:white;padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,0.06)}
+
+    /* Courses */
+    .courses{margin-top:22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+    .course{padding:14px;border-radius:10px;border:1px solid #e6eef3}
+    .course h3{font-size:16px;margin-bottom:6px}
+    .course p{font-size:13px;color:#475569}
+
+    /* About / Features */
+    .features{display:flex;gap:12px;margin-top:18px}
+    .features .f{flex:1;padding:12px}
+
+    /* Testimonials */
+    .testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:18px}
+    .testimonial{padding:12px;background:#f8fafc;border-radius:10px}
+
+    /* Contact */
+    .contact{display:grid;grid-template-columns:1fr 380px;gap:16px;margin-top:18px}
+    label{display:block;font-size:13px;color:#334155;margin-bottom:6px}
+    input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid #e2e8f0;margin-bottom:10px}
+    button.submit{background:#06b6d4;border:none;color:#fff;padding:12px 14px;border-radius:8px;font-weight:600}
+
+    /* Footer */
+    footer{margin-top:26px;padding:18px;text-align:center;color:#475569}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .contact{grid-template-columns:1fr}
+      nav{display:none}
+    }
+
+    /* Small helper */
+    .muted{color:#6b7280;font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">STAR X</div>
+        <div>
+          <h1>STAR X-PRT COMPUTER TECHNICAL INSTITUTE</h1>
+          <div class="muted">Dhanghata, Sant Kabir Nagar</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#courses">Courses</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn">Enroll Now</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="lead">
+        <h2>Professional computer courses — शुरुआत से expert तक</h2>
+        <p>हमारे practical और classroom-based ट्रेनिंग से आप कंप्यूटर टाइपिंग, MS Office, Tally, Basic to Advanced Computer, Web Development, Graphic Designing, Mobile Repairing व अन्य technical skills सीख सकते हैं।</p>
+        <div class="cta">
+          <a class="primary" href="#contact">Apply Now</a>
+          <a class="secondary" href="#courses">View Courses</a>
+        </div>
+
+        <div style="margin-top:14px" class="card">
+          <strong>Address:</strong> DHANGHATA, SANT KABIR NAGAR<br>
+          <strong>Contact:</strong> <a href="tel:+917348193282">+91 73481 93282</a>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3>Quick Facts</h3>
+        <ul style="margin-top:10px;line-height:1.6">
+          <li>Timing: Morning - Evening (Flexible batches)</li>
+          <li>Short-term & Long-term courses</li>
+          <li>Practical lab with experienced trainers</li>
+          <li>Placement assistance & certification</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="courses" class="card" style="margin-top:16px">
+      <h2 style="margin-bottom:10px">हमारे Courses</h2>
+      <div class="courses">
+        <div class="course">
+          <h3>Basic Computer</h3>
+          <p>Fundamentals, MS Office, Internet usage — beginners के लिए perfect।</p>
+        </div>
+        <div class="course">
+          <h3>Web Development</h3>
+          <p>HTML, CSS, JavaScript, Responsive Design & Projects।</p>
+        </div>
+        <div class="course">
+          <h3>Graphic Designing</h3>
+          <p>Photoshop, Illustrator, Thumbnail Design — practical projects।</p>
+        </div>
+        <div class="course">
+          <h3>Tally & Accounting</h3>
+          <p>Accounting basics से लेकर Tally ERP तक।</p>
+        </div>
+        <div class="course">
+          <h3>Mobile Repairing</h3>
+          <p>Hardware + Software, practical lab assignments।</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="features card">
+      <div class="f">
+        <h3>हमारे बारे में</h3>
+        <p class="muted">STAR X-PRT Computer Technical Institute, Dhanghata — हमारा मकसद students को employable skill देना है। छोटा batch size, hands-on lab और industry aligned curriculum हमारी खासियत है।</p>
+      </div>
+      <div class="f">
+        <h3>Facilities</h3>
+        <ul class="muted" style="margin-top:8px;line-height:1.6">
+          <li>डेडिकेटेड कंप्यूटर लैब</li>
+          <li>प्रोजेक्ट-based सिखाई</li>
+          <li>सर्टिफिकेट & placement guidance</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h2>Students Testimonials</h2>
+      <div class="testimonials">
+        <div class="testimonial">
+          <strong>Ramesh</strong>
+          <p class="muted">"Trainer ने practical तरीके से सिखाया, अब job लगा हुआ है।"</p>
+        </div>
+        <div class="testimonial">
+          <strong>Sita</strong>
+          <p class="muted">"Web development course से मुझे freelance project मिल गया।"</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="card">
+        <h2>Enroll / Contact Form</h2>
+        <form id="contactForm">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="पूरा नाम" required>
+
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" placeholder="10-digit mobile" pattern="[0-9]{10}" required>
+
+          <label for="course">Course Interested</label>
+          <select id="course" name="course">
+            <option>Basic Computer</option>
+            <option>Web Development</option>
+            <option>Graphic Designing</option>
+            <option>Tally & Accounting</option>
+            <option>Mobile Repairing</option>
+          </select>
+
+          <label for="msg">Message (optional)</label>
+          <textarea id="msg" name="message" rows="4" placeholder="अगर कुछ बताना हो"></textarea>
+
+          <button class="submit" type="submit">Submit</button>
+          <div id="formMsg" style="margin-top:10px"></div>
+        </form>
+      </div>
+
+      <aside class="card">
+        <h3>Contact Info</h3>
+        <p><strong>Institute:</strong> STAR X-PRT COMPUTER TECHNICAL INSTITUTE</p>
+        <p><strong>Address:</strong> DHANGHATA, SANT KABIR NAGAR</p>
+        <p><strong>Phone:</strong> <a href="tel:+917348193282">+91 73481 93282</a></p>
+        <p class="muted">Office timing: 10:00 AM — 6:00 PM</p>
+      </aside>
+    </section>
+
+    <footer class="card">
+      <div>
+        © <span id="year"></span> STAR X-PRT COMPUTER TECHNICAL INSTITUTE — All rights reserved.
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Form handling (simple front-end validation + mock submit)
+    const form = document.getElementById('contactForm');
+    const formMsg = document.getElementById('formMsg');
+
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const phonePattern = /^[0-9]{10}$/;
+      if(!name){
+        formMsg.textContent = 'Name required.'; formMsg.style.color='red'; return;
+      }
+      if(!phonePattern.test(phone)){
+        formMsg.textContent = 'Enter a valid 10-digit mobile number.'; formMsg.style.color='red'; return;
+      }
+
+      // Simulate success
+      formMsg.style.color='green';
+      formMsg.textContent = 'Thank you! Your enquiry has been received. हम जल्दी contact करेंगे।';
+      form.reset();
+
+      // In real deployment, here you'd send data to server via fetch/AJAX
+    });
+  </script>
+</body>
+</html>
